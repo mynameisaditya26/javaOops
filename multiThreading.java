@@ -4,7 +4,7 @@ class Task1 extends Thread{
         for(int i = 1; i <= 5; i++){
             System.out.println("Task 1 : " + i);
             try{
-                Thread.sleep(1000);
+                Thread.sleep(1000);  // 1s
             }
             catch(InterruptedException e){
                 System.out.println("Thread interrupted");
@@ -19,7 +19,7 @@ class Task2 extends Thread{
         for(int i = 1; i <= 5; i++){
             System.out.println("Task 2 : " + i);
             try{
-                Thread.sleep(10000);
+                Thread.sleep(10000);  //10s
             }
             catch(InterruptedException e){
                 System.out.println("Thread interrupted");
